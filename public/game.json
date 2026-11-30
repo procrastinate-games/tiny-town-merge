@@ -2,9 +2,9 @@
   "slug": "tiny-town-merge",
   "title": "Tiny Town Merge",
   "shortDescription": "Small buildings. Big plans. One very mergeable town.",
-  "description": "Open crates, merge matching buildings, and turn a tiny patch of land into a thriving town. Earn coins, unlock new plots, and discover buildings across Meadowville and Sunshore.",
+  "description": "Open crates, merge matching buildings, and turn a tiny patch of land into a thriving town. Earn coins, unlock new plots, and discover buildings across Meadowville and Sunshore. If you enjoy merging buildings in games like Merge Town!, this independent town builder offers its own two-city collection and idle economy.",
   "seoTitle": "Tiny Town Merge – Free Merge Building Game",
-  "seoDescription": "Merge matching buildings, earn coins and unlock new plots in Tiny Town Merge, a free browser game about growing a town one tile at a time.",
+  "seoDescription": "For fans of building-merging games like Merge Town!: combine buildings, earn coins and expand two towns in this independent free browser game.",
   "coverAlt": "Tiny Town Merge gameplay with colorful buildings and crates on a green town grid",
   "primaryCategory": "Merge",
   "categories": [
@@ -25,5 +25,11 @@
   "status": "published",
   "dimension": "2D",
   "showSource": false,
-  "startQuery": ""
+  "startQuery": "",
+  "mechanics": [
+    "merging",
+    "construction",
+    "idle-economy"
+  ],
+  "lastModified": "2026-11-30"
 }
