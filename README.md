@@ -102,4 +102,4 @@ The completed implementation passed 62 Vitest cases, 22 Playwright tests across 
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Tiny Town Merge](https://procrastinate.games/games/tiny-town-merge/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
