@@ -57,7 +57,9 @@ Playwright uses `/usr/bin/chromium` when available, otherwise its installed Chro
 
 ## Deploy
 
-Published on Cloudflare Workers: **https://pg-tiny-town-merge.register-c02.workers.dev/**
+Published on Cloudflare Workers: **https://tiny-town-merge.procrastinate.games/**
+
+Progress and settings start fresh at the new address. The previous address, https://pg-tiny-town-merge.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
 
 `wrangler.jsonc` serves the Vite build (`dist/`) as static assets from the Worker `pg-tiny-town-merge`. Cloudflare Workers Builds runs `npm test && npm run build` and then `npx wrangler@4 deploy` on every push to `main`; if the tests or the build fail, nothing is deployed. `.github/workflows/ci.yml` runs the same checks on GitHub (it does not publish). GitHub Pages is no longer used.
 
