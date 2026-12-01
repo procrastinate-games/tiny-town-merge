@@ -40,6 +40,18 @@ export const fmt = (n: number) =>
         : n >= 1000
           ? `${(n / 1000).toFixed(1).replace(/\.0$/, "")}K`
           : n.toFixed(n < 10 && n % 1 !== 0 ? 1 : 0);
+declare const __GAME_VERSION__: string;
+declare const __GAME_COMMIT__: string;
+declare const __BUILD_DATE__: string;
+
+const BUILD_INFO_TEXT = [
+  `v${__GAME_VERSION__}`,
+  __GAME_COMMIT__ ? __GAME_COMMIT__.slice(0, 7) : undefined,
+  __BUILD_DATE__ || undefined,
+]
+  .filter(Boolean)
+  .join(" · ");
+
 type Modal =
   | "shop"
   | "upgrades"
@@ -1185,6 +1197,30 @@ export default function App() {
                       Reset progress
                     </button>
                   )}
+                </div>
+                <div className="setting-row">
+                  <div>
+                    <strong>Version</strong>
+                    <p className="small muted">{BUILD_INFO_TEXT}</p>
+                  </div>
+                  <button
+                    className="secondary-button"
+                    onClick={() => {
+                      const full = [
+                        `tiny-town-merge v${__GAME_VERSION__}`,
+                        __GAME_COMMIT__ ? `commit ${__GAME_COMMIT__}` : undefined,
+                        __BUILD_DATE__ ? `built ${__BUILD_DATE__}` : undefined,
+                      ]
+                        .filter(Boolean)
+                        .join(" · ");
+                      void navigator.clipboard
+                        ?.writeText(full)
+                        .then(() => notify("Build info copied."))
+                        .catch(() => notify(full));
+                    }}
+                  >
+                    Copy
+                  </button>
                 </div>
               </>
             )}
