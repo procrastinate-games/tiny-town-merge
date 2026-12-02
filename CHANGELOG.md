@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 — 2026-12-03
+
+- Prepares account sync: when you are signed in on procrastinate.games, your town can be saved to your account and continued on another device (after you agree). Nothing changes when you play without an account.
+
 ## 1.0.3 — 2026-12-02
 
 - Show the published game version and build details in Settings, with a button to copy them.
