@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6 — 2026-12-03
+
+- Fixes account sync on a new device: loading your saved town can no longer be overwritten by a fresh one.
+
 ## 1.0.5 — 2026-12-03
 
 - Account sync now keeps your progress up to date while you play, not only when you leave the game.
