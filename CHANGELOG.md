@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 — 2026-12-03
+
+- Account sync now keeps your progress up to date while you play, not only when you leave the game.
+
 ## 1.0.4 — 2026-12-03
 
 - Prepares account sync: when you are signed in on procrastinate.games, your town can be saved to your account and continued on another device (after you agree). Nothing changes when you play without an account.
