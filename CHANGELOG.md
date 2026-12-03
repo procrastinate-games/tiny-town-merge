@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 — 2026-12-03
+
+- Account sync now copies only this game's own saved data.
+
 ## 1.0.6 — 2026-12-03
 
 - Fixes account sync on a new device: loading your saved town can no longer be overwritten by a fresh one.
