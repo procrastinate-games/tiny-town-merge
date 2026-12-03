@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 — 2026-12-03
+
+- Account sync is now loaded from procrastinate.games when you play there, so it can be improved without updating the game.
+
 ## 1.0.7 — 2026-12-03
 
 - Account sync now copies only this game's own saved data.
