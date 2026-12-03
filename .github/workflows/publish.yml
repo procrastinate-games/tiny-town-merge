@@ -7,8 +7,5 @@ permissions:
   contents: read
 jobs:
   publish:
-    # Pilot for the portal-served cloud-save script (pg-website#55): follows game-publisher `next` until v8.
-    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@next
+    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v8
     secrets: inherit
-    with:
-      platform-ref: next
