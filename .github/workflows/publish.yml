@@ -7,8 +7,5 @@ permissions:
   contents: read
 jobs:
   publish:
-    # Pilot for cloud saves: follows game-publisher branch `next` until the next release tag.
-    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@next
+    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v7
     secrets: inherit
-    with:
-      platform-ref: next
